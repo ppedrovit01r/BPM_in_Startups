@@ -8,7 +8,7 @@ Below is the detailed list of the 23 primary studies selected and analyzed in th
 
 | ID | Authors | Year | Title | Venue (Journal / Conference) | DOI / Link |
 |:---:|---|:---:|---|---|---|
-| 1 | Suroso et al. | 2020 | Business process management for startup in indonesia | IEEE Access | [10.1109/ACCESS.2020.9468745](https://doi.org/10.1109/ACCESS.2020.9468745) |
+| 1 | Suroso et al. | 2020 | Business process management for startup in indonesia | IEEE Access | [10.1109/ICOT51877.2020.9468745](https://doi.org/10.1109/ICOT51877.2020.9468745) |
 | 2 | Farooq et al. | 2020 | Blockchain-Based Software Process Improvement (BBSPI): An Approach for SMEs to Perform Process Improvement | IEEE Access | [10.1109/ACCESS.2021.3049904](https://doi.org/10.1109/ACCESS.2021.3049904) |
 | 3 | Choras et al. | 2020 | Measuring and Improving Agile Processes in a Small-Size Software Development Company | IEEE Access | [10.1109/ACCESS.2020.2990117](https://doi.org/10.1109/ACCESS.2020.2990117) |
 | 4 | Berg et al. | 2020 | Achieving agility and quality in product development - an empirical study of hardware startups | Journal of Systems and Software | [10.1016/j.jss.2020.110599](https://doi.org/10.1016/j.jss.2020.110599) |
